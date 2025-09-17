@@ -1,0 +1,6 @@
+apiVersion: "pipelinesascode.tekton.dev/v1alpha1"
+kind: Repository
+metadata:
+  name: testing-remote-clusters-gitops-repository
+spec:
+  url: https://github.com/rhdh-JslYoon-org/testing-remote-clusters-gitops
